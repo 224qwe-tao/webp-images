@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced WEBP to PNG Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>WEBP to PNG Converter</h1>
+        <p>Supports .WEBP files OR .ZIP archives containing WebP.</p>
+
+        <div class="section upload-area">
+            <label for="fileInput" class="custom-file-upload">
+                📂 Select WEBP or ZIP Files
+            </label>
+            <input type="file" id="fileInput" accept=".webp, .zip" multiple>
+            <div id="file-count">No files selected</div>
+        </div>
+
+        <div class="section settings-area">
+            <h3>Output Settings</h3>
+            <div class="radio-group">
+                <label>
+                    <input type="radio" name="outputMode" value="zip" checked>
+                    Download as single <strong>.ZIP</strong> file
+                </label>
+                <label>
+                    <input type="radio" name="outputMode" value="folder">
+                    Save individual <strong>.PNG</strong> files to folder
+                </label>
+            </div>
+            <small class="note" id="folder-note" style="display:none; color: #d97706;">
+                Note: Saving to a specific folder works best in Chrome/Edge.
+            </small>
+        </div>
+
+        <div class="controls">
+            <button id="convertBtn" disabled>Start Conversion</button>
+            <button id="clearBtn" class="secondary">Clear All</button>
+        </div>
+
+        <div id="status"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+:root {
+    --primary: #2563eb;
+    --primary-hover: #1d4ed8;
+    --bg: #f3f4f6;
+    --card: #ffffff;
+    --text: #1f2937;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: var(--card);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 100%;
+    max-width: 550px;
+}
+
+h1 { margin-bottom: 0.5rem; }
+p { color: #6b7280; margin-bottom: 1.5rem; }
+
+/* Sections */
+.section {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+/* File Input */
+input[type="file"] { display: none; }
+
+.custom-file-upload {
+    border: 2px dashed #cbd5e1;
+    display: block;
+    padding: 1rem;
+    cursor: pointer;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.2s;
+    background: #f8fafc;
+}
+
+.custom-file-upload:hover {
+    border-color: var(--primary);
+    background-color: #eff6ff;
+    color: var(--primary);
+}
+
+#file-count { margin-top: 10px; font-weight: bold; }
+
+/* Settings Area */
+.settings-area { text-align: left; }
+.settings-area h3 { margin-top: 0; font-size: 1.1rem; }
+.radio-group label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+.note { display: block; margin-top: 5px; font-size: 0.85rem; }
+
+/* Buttons */
+.controls { display: flex; gap: 10px; justify-content: center; }
+
+button {
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover { background-color: var(--primary-hover); }
+button:disabled { background-color: #9ca3af; cursor: not-allowed; }
+button.secondary { background-color: #ef4444; }
+button.secondary:hover { background-color: #dc2626; }
+
+#status { margin-top: 15px; font-size: 0.9rem; font-weight: 500; }
